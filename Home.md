@@ -1,1 +1,1 @@
-Welcome to the gitacco wiki!
+わけがわからないよ
